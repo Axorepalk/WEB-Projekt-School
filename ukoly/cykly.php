@@ -33,3 +33,28 @@ for ($i = 1; $i <= 100; $i++) {
 }
 ?>
 <p>Součet čísel: <?php echo $sum; ?></p>
+<h1>Ukol E</h1>
+<?php
+$counter = 10;
+while ($counter >= 1) { ?>
+    <p><?php echo $counter; ?></p><?php
+    $counter--;
+}
+?>
+<p>Hotovo!</p>
+<h1>Ukol F</h1>
+<?php
+$number = 8;
+?>
+<p>Výpis while:</p>
+<?php
+while ($number < 5) { ?>
+    <p><?php echo $number; ?></p><?php
+}
+?>
+<p>Výpis do...while:</p>
+<?php
+do { ?>
+    <p><?php echo $number; ?></p><?php
+} while ($number < 5);
+?>
