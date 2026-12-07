@@ -44,3 +44,6 @@ foreach ($points as $point) {
 <h2>E - výborní a maximum</h2>
 <p>Výborných výsledků (>= <?= $excellentThreshold ?> bodů): <?= $excellentCount ?></p>
 <p>Nejvyšší počet bodů: <?= $maximum ?></p>
+
+
+<p>tmp</p>
